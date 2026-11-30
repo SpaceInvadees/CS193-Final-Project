@@ -1,10 +1,11 @@
-.dropdown-buttons {
+/* All percentage values are to make the website scalable with the size of the GUI window */
+.dropdown-buttons { /* Keeps the buttons in line in the dropdown */
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-table {
+table { /* Keeps the table in the center */
     width: 100vh;
     display: flex;
     justify-content: center;
@@ -19,11 +20,10 @@ h3 {
     color: white;
 }
 
-tr {
+tr { /* Keep table elements in the center */
     display: flex;
     justify-content: center;
     align-items: center;
-    
 }
 
 td {
@@ -31,40 +31,30 @@ td {
     font-size: 16px;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
 p {
     color: white;
 }
 
-a:hover {
+a {
+    text-decoration: none;
+}
+
+a:hover { /* Makes buttons and links easier to read */
     font-size: 110%;
-    animation-name: rainbow;
-    animation-duration: 20s;
-    animation-iteration-count: infinite;
 }
 
-@keyframes rainbow {
-    0% {color: #ffd800;}
-    50% {color: #7902aa;}
-    100% {color: #ffd800;}
-}
-
-.link-button {
+.link-button { /* Adds on to Pure.css for button-making */
     background-image: repeating-linear-gradient(90deg, #ffffff, #bcbcbc, #ffffff, #bcbcbc, #ffffff);
     opacity: 50%;
 }
 
-body {
+body { /* Allows the body to cover the whole site */
     background-image: repeating-linear-gradient(90deg, #920606, #a96007 20%, #ada206 40%, #028121 60%, #06349f 80%, #770088);
     background-size: 101.5%;
     margin: auto;
 }
 
-.text {
+.text { 
     background-image: repeating-linear-gradient(90deg, #5bcefb, #f5a9b8, #ffffff, #f5a9b8, #5bcefb);
     background-clip: text;
     color: transparent;
@@ -104,7 +94,7 @@ li {
     justify-content: center;
 }
   
-.dropdown-button:hover {
+.dropdown-button:hover { /* Makes dropdown buttons easier to see */
     background-image: repeating-linear-gradient(90deg, #5bcefb, #f5a9b8, #ffffff, #f5a9b8, #5bcefb);
     background-clip: text;
     color: transparent;
