@@ -43,3 +43,4 @@ You are also able to run the GUI through the GitHub link in "Settings>Pages"
 
 ### Demo
 
+https://youtu.be/Zcd1ER1Jt4Q?si=4illhK4d4byWKrqH
