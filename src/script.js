@@ -7,6 +7,6 @@ window.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  editable.addEventListener('input', () => {
-    localStorage.setItem('savedContent', editable.innerHTML);
-  });
+editable.addEventListener('input', () => {
+  localStorage.setItem('savedContent', editable.innerHTML);
+});
