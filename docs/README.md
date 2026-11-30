@@ -9,6 +9,7 @@ Discrimination against the LGBTQ+ community is horrifically commonplace in the m
 ## How it Works
 
 This program is a website with multiple pages that users can click to through the navigation bar (nature.com to index.html, Key Figures to history.html, Key Events to moments.html, Information to info.html, and Support to help.html). They can read the information on the webpages, click on the source links provided on each information page (which will send them to the respective websites), and are even able to add edit requests on a piece of the info.html webpage, which will save locally even if the page is left or reloaded.
+![Design Diagram](Untitled Diagram.drawio.png)
 
 ### Tech Stack
 
